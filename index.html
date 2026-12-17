@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXURY HOMES | Authorized Channel Partner — Noida &amp; Greater Noida West Residential Properties</title>
+  <meta name="description" content="Luxury Homes is an Independent Authorized Channel Partner marketing residential real estate projects in Noida, Greater Noida West and NCR. Explore 2, 3 &amp; 4 BHK apartments, floor plans, price lists and book a free site visit." />
+  <meta name="keywords" content="Luxury Homes, Authorized Channel Partner, Noida Real Estate, Greater Noida West Apartments, 2 BHK 3 BHK 4 BHK Noida Extension, NCR Residential Projects" />
+  <meta property="og:title" content="LUXURY HOMES | Authorized Channel Partner — Noida &amp; Greater Noida West" />
+  <meta property="og:description" content="Discover premium residential properties in Noida, Greater Noida West and NCR. Schedule a complimentary site visit with Luxury Homes." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/hero-towers.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       SECTION 1: STICKY TOP HEADER & BUSINESS IDENTITY
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <!-- Top Identity & Mandatory RERA Compliance Row -->
+    <div class="header-top">
+      <div class="container header-top-inner">
+        <!-- LEFT SIDE: Logo + AUTHORIZED CHANNEL PARTNER -->
+        <a href="#home" class="brand-lockup" aria-label="Luxury Homes Home">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 44 44" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="1.5" y="1.5" width="41" height="41" rx="8" fill="#0A192F" stroke="#C9A24B" stroke-width="1.5"/>
+              <path d="M12 31V17L22 10L32 17V31" stroke="#E5C77B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M17 31V21H27V31" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="9" y1="31" x2="35" y2="31" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name" data-config="brand.name">LUXURY HOMES</span>
+            <span class="brand-partner-badge" data-config="brand.label">AUTHORIZED CHANNEL PARTNER</span>
+          </div>
+        </a>
+
+        <!-- RIGHT SIDE: Prominent Project RERA Number + RERA QR Code + Call Now -->
+        <div class="header-right-group">
+          <div class="rera-header-box" title="Editable Project RERA Registration & QR Code Placeholder">
+            <div class="rera-text">
+              <span class="rera-label" data-config="rera.projectReraLabel">Project RERA Reg. No.</span>
+              <span class="rera-number" id="header-rera-number" data-config="rera.projectReraNumber">UPRERAPRJ512436/07/2024</span>
+            </div>
+            <button type="button" class="rera-qr-btn" id="rera-qr-trigger" aria-label="Inspect Project RERA QR Code">
+              <img
+                id="header-rera-qr"
+                src="assets/brochure/rera-qr.png"
+                alt="Official Project RERA QR Code"
+                width="42"
+                height="42"
+              />
+              <span class="qr-hint">RERA QR</span>
+            </button>
+          </div>
+
+          <a href="tel:+919800000000" class="btn btn-gold btn-call-now" id="header-call-btn">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>Call Now</span>
+          </a>
+
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Navigation Bar -->
+    <nav class="header-nav" id="primary-nav" aria-label="Primary Navigation">
+      <div class="container header-nav-inner">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#floor-plans" class="nav-link">Floor Plans</a></li>
+          <li><a href="#amenities" class="nav-link">Amenities</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#location" class="nav-link">Location</a></li>
+          <li><a href="#contact" class="nav-link">Contact Us</a></li>
+        </ul>
+        <div class="nav-quick-actions">
+          <button type="button" class="btn-link-gold" data-open-modal="site-visit">
+            Book Free Site Visit &rarr;
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 2: HERO BANNER + DESKTOP/MOBILE ENQUIRY FORM
+         ========================================================= -->
+    <section class="hero-section" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/brochure/hero-twilight-towers.jpg" alt="Luxury high-rise residential towers in Noida and Greater Noida West" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- Hero Left Content -->
+        <div class="hero-content reveal">
+          <div class="hero-eyebrow">
+            <span class="dot"></span>
+            <span>INDEPENDENT AUTHORIZED CHANNEL PARTNER • NOIDA, GREATER NOIDA WEST &amp; NCR</span>
+          </div>
+
+          <h1 class="hero-title">
+            Find Your Dream Home in Noida &amp; Greater Noida West
+          </h1>
+
+          <p class="hero-subtitle">
+            Discover Premium Residential Properties, Modern Lifestyle and Exceptional Living Experiences.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-gold btn-lg">
+              Explore Projects
+            </a>
+            <button type="button" class="btn btn-outline-light btn-lg" data-open-modal="brochure">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download Brochure
+            </button>
+            <button type="button" class="btn btn-navy-gold btn-lg" data-open-modal="site-visit">
+              Book Free Site Visit
+            </button>
+          </div>
+
+          <div class="hero-trust-strip">
+            <div class="trust-item">
+              <strong>RERA Verified Guidance</strong>
+              <span>Transparent Project Documentation</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <strong>2, 3 &amp; 4 BHK Homes</strong>
+              <span>Curated NCR Developments</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <strong>Guided Site Visits</strong>
+              <span>Zero Advisory Fee for Buyers</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Side (Desktop) / Below Banner (Mobile) Enquiry Form -->
+        <aside class="hero-form-card reveal" aria-label="Quick Property Enquiry Form">
+          <div class="form-card-header">
+            <span class="form-kicker">INSTANT PROPERTY ASSISTANCE</span>
+            <h2>Request Price List &amp; Free Site Visit</h2>
+            <p>Speak with our senior property advisor for verified floor plans &amp; availability.</p>
+          </div>
+
+          <form id="hero-enquiry-form" class="lead-form" data-form-source="Hero Banner Enquiry" novalidate>
+            <div class="form-group">
+              <label for="hero-name">Full Name *</label>
+              <input type="text" id="hero-name" name="name" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="hero-phone">Mobile / WhatsApp Number *</label>
+              <div class="phone-input-wrap">
+                <span class="country-code">+91</span>
+                <input type="tel" id="hero-phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="hero-email">Email Address</label>
+                <input type="email" id="hero-email" name="email" placeholder="you@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="hero-config">Configuration</label>
+                <select id="hero-config" name="configuration">
+                  <option value="2 BHK Apartments">2 BHK Apartments</option>
+                  <option value="3 BHK Apartments" selected>3 BHK Apartments</option>
+                  <option value="4 BHK Apartments">4 BHK Apartments</option>
+                  <option value="All Configurations">Explore All Options</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="hero-purpose">Enquiry Preference</label>
+              <select id="hero-purpose" name="purpose">
+                <option value="Book Free Site Visit">Book Free Site Visit</option>
+                <option value="Request Price List & Floor Plans">Request Price List &amp; Floor Plans</option>
+                <option value="Download Project Brochure">Download Project Brochure</option>
+                <option value="General Property Consultation">General Property Consultation</option>
+              </select>
+            </div>
+
+            <label class="consent-check">
+              <input type="checkbox" name="consent" checked required />
+              <span>I authorize Luxury Homes (Authorized Channel Partner) to contact me via Call, SMS, Email, or WhatsApp regarding residential projects.</span>
+            </label>
+
+            <button type="submit" class="btn btn-gold btn-block">
+              Get Instant Details &amp; Callback
+            </button>
+
+            <button type="button" class="btn btn-whatsapp btn-block" id="hero-whatsapp-btn">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .422 0 .609.016.188.016.453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.313.328-.141.641.172.313.781 1.297 1.688 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.5.125.688-.094.188-.219.797-.922 1.016-1.234.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.313.156.531.234.609.359.078.125.078.734-.172 1.438z"/>
+              </svg>
+              Connect Instantly on WhatsApp
+            </button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: ABOUT LUXURY HOMES
+         ========================================================= -->
+    <section class="section section-light" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-image-frame">
+            <img src="assets/brochure/daylight-towers.jpg" alt="Neo-classical luxury residential towers and landscaped avenues" loading="lazy" />
+            <div class="about-badge-card">
+              <span class="badge-gold">INDEPENDENT AUTHORIZED CHANNEL PARTNER</span>
+              <p>Serving Homebuyers Across Noida, Greater Noida West &amp; NCR</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow">ABOUT LUXURY HOMES</span>
+          <h2 class="section-title">Your Trusted Real Estate Channel Partner</h2>
+          <p class="lead-text">
+            <strong>Luxury Homes</strong> operates as an <strong>Independent Authorized Channel Partner</strong> dedicated to helping homebuyers and investors discover curated residential properties across Noida, Greater Noida West, and the wider NCR region.
+          </p>
+          <p>
+            We are an independent advisory and marketing partner—not a property developer or builder. Our role is to simplify your home-buying journey by providing clear project comparisons, official RERA documentation checks, transparent floor plan walkthroughs, updated developer price sheets, and well-coordinated property site visits.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">01</div>
+              <div>
+                <h3>Unbiased Property Discovery</h3>
+                <p>Explore multiple residential developments across Noida &amp; Greater Noida West tailored to your family's budget and space needs.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">02</div>
+              <div>
+                <h3>Verified Project Details &amp; RERA</h3>
+                <p>Review official RERA numbers, payment structures, and configuration specifications before you commit.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">03</div>
+              <div>
+                <h3>Guided Site Visit Coordination</h3>
+                <p>Schedule personalized tours of sample flats and project sites with dedicated advisor support at zero buyer fee.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <button type="button" class="btn btn-navy" data-open-modal="site-visit">Schedule a Guided Site Visit</button>
+            <a href="#projects" class="btn btn-outline-navy">Browse Featured Projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: FEATURED PROJECTS
+         ========================================================= -->
+    <section class="section section-tint" id="projects">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow">CURATED RESIDENTIAL PORTFOLIO</span>
+          <h2 class="section-title">Featured Projects in Noida &amp; Greater Noida West</h2>
+          <p class="section-subtitle">
+            Explore residential offerings marketed by Luxury Homes. All project entries below are structured as editable placeholders ready for your official project inventory.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Hydrated dynamically from js/site-config.js (with accessible initial fallback) -->
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <img src="assets/project-emerald.jpg" alt="Emerald Courtyard Residences Sample Project" loading="lazy" />
+              <span class="project-badge">Featured Enclave • Placeholder</span>
+            </div>
+            <div class="project-body">
+              <p class="project-location">Sector [XX], Greater Noida West (Editable)</p>
+              <h3 class="project-name">Emerald Courtyard Residences (Sample Project)</h3>
+              <p class="project-configs"><strong>Configurations:</strong> 2 BHK | 3 BHK | 4 BHK Apartments</p>
+              <ul class="project-highlights">
+                <li>3-Side Open Corner Layouts</li>
+                <li>Central Landscaped Podium Park</li>
+                <li>Modern Clubhouse &amp; Wellness Zone</li>
+              </ul>
+              <div class="project-rera-pill">RERA: UPRERAPRJXXXXXX (Placeholder)</div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-outline-navy" data-project-detail="project-1">View Details</button>
+                <button type="button" class="btn btn-gold" data-enquire-project="Emerald Courtyard Residences">Enquire Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: PROJECT OVERVIEW (2-COLUMN LAYOUT)
+         ========================================================= -->
+    <section class="section section-navy" id="overview">
+      <div class="container overview-grid">
+        <div class="overview-content reveal">
+          <span class="section-eyebrow gold" id="overview-tag">FEATURED PROJECT SHOWCASE (EDITABLE)</span>
+          <h2 class="section-title light" id="overview-title">
+            Thoughtfully Planned Residential Living in Noida &amp; Greater Noida West
+          </h2>
+          <p class="overview-intro" id="overview-intro">
+            This section presents a structured overview of the featured residential development. All specifications below serve as clearly marked placeholders until official developer documentation, RERA filings, and master layout approvals are supplied.
+          </p>
+
+          <div class="overview-specs-grid" id="overview-specs">
+            <div class="spec-box">
+              <span class="spec-label">Location</span>
+              <span class="spec-value">Sector [XX], Greater Noida West / Noida (Placeholder)</span>
+            </div>
+            <div class="spec-box">
+              <span class="spec-label">Residential Towers</span>
+              <span class="spec-value">[XX] High-Rise Towers (Placeholder)</span>
+            </div>
+            <div class="spec-box">
+              <span class="spec-label">Total Project Area</span>
+              <span class="spec-value">[XX] Acres • [XX]% Open Greens (Placeholder)</span>
+            </div>
+            <div class="spec-box">
+              <span class="spec-label">Unit Configurations</span>
+              <span class="spec-value">2 BHK, 3 BHK &amp; 4 BHK Residences</span>
+            </div>
+          </div>
+
+          <div class="overview-lists">
+            <div class="overview-list-col">
+              <h3>Project Highlights</h3>
+              <ul id="overview-highlights">
+                <li>Low-density master planning with generous green setbacks (Editable)</li>
+                <li>Wide landscaped podiums &amp; pedestrian-friendly pathways</li>
+                <li>Cross-ventilated apartments with expansive sit-out balconies</li>
+                <li>High-speed passenger &amp; service elevators in every tower</li>
+              </ul>
+            </div>
+            <div class="overview-list-col">
+              <h3>Lifestyle Features</h3>
+              <ul id="overview-lifestyle">
+                <li>Grand Residents' Clubhouse &amp; Lounge</li>
+                <li>Resort-Style Pool Deck &amp; Fitness Studio</li>
+                <li>Dedicated Co-Working &amp; Community Spaces</li>
+                <li>24×7 Multi-Tier Access Control &amp; CCTV</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="overview-cta">
+            <button type="button" class="btn btn-gold" data-open-modal="brochure">Request Official Brochure</button>
+            <button type="button" class="btn btn-outline-light" data-open-modal="site-visit">Arrange Site Visit</button>
+          </div>
+        </div>
+
+        <div class="overview-visual reveal">
+          <div class="overview-img-card overview-zoomable" id="overview-image-trigger" role="button" tabindex="0" aria-label="Click to enlarge Master Site Plan">
+            <img id="overview-image" src="assets/brochure/master-plan.jpg" alt="Master site layout plan from project brochure" loading="lazy" />
+            <div class="overview-floating-note">
+              <span class="note-tag">OFFICIAL MASTER SITE PLAN • CLICK TO ENLARGE</span>
+              <p>Explore all 22 landscaped zones, swimming pool, clubhouse, and tower clusters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: FLOOR PLANS AND CONFIGURATIONS
+         ========================================================= -->
+    <section class="section section-light" id="floor-plans">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow">SPACIOUS ARCHITECTURAL LAYOUTS</span>
+          <h2 class="section-title">Floor Plans &amp; Apartment Configurations</h2>
+          <p class="section-subtitle">
+            Compare illustrative 2 BHK, 3 BHK, and 4 BHK apartment layouts. Areas and prices are editable placeholders pending official developer sheets.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter Floor Plans">
+          <button type="button" class="filter-tab active" data-plan-filter="all" role="tab" aria-selected="true">All Configurations</button>
+          <button type="button" class="filter-tab" data-plan-filter="2bhk" role="tab" aria-selected="false">2 BHK Apartments</button>
+          <button type="button" class="filter-tab" data-plan-filter="3bhk" role="tab" aria-selected="false">3 BHK Apartments</button>
+          <button type="button" class="filter-tab" data-plan-filter="4bhk" role="tab" aria-selected="false">4 BHK Apartments</button>
+        </div>
+
+        <div class="floorplans-grid" id="floorplans-grid">
+          <!-- Populated from js/site-config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: PRICE LIST
+         ========================================================= -->
+    <section class="section section-tint" id="price-list">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow">TRANSPARENT COSTING &amp; PAYMENT PLANS</span>
+          <h2 class="section-title">Indicative Price List</h2>
+          <p class="section-subtitle">
+            Prices are kept strictly editable until official developer cost sheets are supplied. Request the latest verified price sheet and payment plan directly from our team.
+          </p>
+        </div>
+
+        <div class="price-table-card reveal">
+          <div class="table-responsive">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Apartment Configuration</th>
+                  <th>Tentative Area (Editable)</th>
+                  <th>Starting Price (Editable)</th>
+                  <th>Payment Plan</th>
+                  <th class="text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody id="price-table-body">
+                <!-- Populated from js/site-config.js -->
+              </tbody>
+            </table>
+          </div>
+          <div class="price-table-footer">
+            <p>* Note: No prices or carpet/super areas are invented. Replace placeholders in <code>js/site-config.js</code> with official developer RERA-approved price lists.</p>
+            <button type="button" class="btn btn-navy" data-open-modal="price-sheet">Download Cost Sheet</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: AMENITIES (ICON-BASED GRID)
+         ========================================================= -->
+    <section class="section section-light" id="amenities">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow">CURATED LIFESTYLE ECOSYSTEM</span>
+          <h2 class="section-title">World-Class Residential Amenities</h2>
+          <p class="section-subtitle">
+            Designed around wellness, recreation, security, and community living for families across every generation.
+          </p>
+        </div>
+
+        <div class="amenities-grid reveal">
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>
+            </div>
+            <h3>Clubhouse</h3>
+            <p>Multi-level social lounge, indoor games &amp; resident concierge hub.</p>
+          </div>
+
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 16c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2M2 20c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2M6 12V6a2 2 0 0 1 2-2h1M14 12V6a2 2 0 0 1 2-2h1M6 9h8"/></svg>
+            </div>
+            <h3>Swimming Pool</h3>
+            <p>Resort-style main pool, kids' splash zone &amp; landscaped deck.</p>
+          </div>
+
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg>
+            </div>
+            <h3>Gymnasium</h3>
+            <p>Modern strength, cardio &amp; wellness training studio.</p>
+          </div>
+
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22V10M12 10C12 6 8 3 4 4c0 4 3 7 8 6zM12 13c0-4 4-7 8-6 0 4-3 7-8 6zM4 22h16"/></svg>
+            </div>
+            <h3>Landscaped Gardens</h3>
+            <p>Lush central greens, shaded sit-outs &amp; tranquil water courts.</p>
+          </div>
+
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="6" r="2.5"/><path d="M5 13l4-2 3 3 3-3 4 2M8 21l2-7M16 21l-2-7"/></svg>
+            </div>
+            <h3>Children's Play Area</h3>
+            <p>Safe, vehicle-free outdoor play zones &amp; activity courts.</p>
+          </div>
+
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6c4.5 3.5 4.5 9.3 0 12.8M18.4 5.6c-4.5 3.5-4.5 9.3 0 12.8M3 12h18"/></svg>
+            </div>
+            <h3>Sports Facilities</h3>
+            <p>Dedicated badminton, tennis, basketball &amp; multipurpose courts.</p>
+          </div>
+
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="14" cy="4" r="2"/><path d="M6 20l4-6 3 2 3-5M9 11l3-3 4 2 3-2"/></svg>
+            </div>
+            <h3>Jogging Track</h3>
+            <p>Scenic perimeter &amp; podium walking and running trails.</p>
+          </div>
+
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>24x7 Security</h3>
+            <p>Gated perimeter, CCTV surveillance, intercom &amp; boom barriers.</p>
+          </div>
+
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Community Centre</h3>
+            <p>Banquet hall &amp; celebration terrace for family gatherings.</p>
+          </div>
+
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 16V8h4a2.5 2.5 0 0 1 0 5H9"/></svg>
+            </div>
+            <h3>Parking</h3>
+            <p>Organized covered resident parking &amp; dedicated visitor bays.</p>
+          </div>
+        </div>
+
+        <div class="amenity-photo-strip reveal" aria-label="Brochure Amenity Highlights">
+          <figure class="amenity-photo-tile" data-lightbox-src="assets/brochure/swimming-pool.jpg" data-lightbox-title="Serene Main Swimming Pool" data-lightbox-caption="Resort-style swimming pool and sunlit deck from project brochure">
+            <img src="assets/brochure/swimming-pool.jpg" alt="Serene Main Swimming Pool" loading="lazy" />
+            <figcaption>Swimming Pool</figcaption>
+          </figure>
+          <figure class="amenity-photo-tile" data-lightbox-src="assets/brochure/sports-basketball.jpg" data-lightbox-title="Outdoor Sports &amp; Basketball Court" data-lightbox-caption="Dedicated outdoor basketball, tennis, and cricket practice facilities">
+            <img src="assets/brochure/sports-basketball.jpg" alt="Basketball and Outdoor Sports Courts" loading="lazy" />
+            <figcaption>Sports Courts</figcaption>
+          </figure>
+          <figure class="amenity-photo-tile" data-lightbox-src="assets/brochure/gymnasium.jpg" data-lightbox-title="Modern Fitness Centre &amp; Gym" data-lightbox-caption="Fully equipped indoor gymnasium &amp; yoga arena">
+            <img src="assets/brochure/gymnasium.jpg" alt="Modern Gymnasium" loading="lazy" />
+            <figcaption>Fitness Studio</figcaption>
+          </figure>
+          <figure class="amenity-photo-tile" data-lightbox-src="assets/brochure/garden-pergola.jpg" data-lightbox-title="Landscaped Gardens &amp; Pergolas" data-lightbox-caption="Shaded garden sit-outs and tranquil green walkways">
+            <img src="assets/brochure/garden-pergola.jpg" alt="Landscaped Gardens and Pergola Sit-outs" loading="lazy" />
+            <figcaption>Landscaped Greens</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 9: GALLERY
+         ========================================================= -->
+    <section class="section section-tint" id="gallery">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow">ARCHITECTURAL SHOWCASE</span>
+          <h2 class="section-title">Project Gallery &amp; Lifestyle Views</h2>
+          <p class="section-subtitle">
+            Illustrative architectural perspectives of residential elevations, podium gardens, and clubhouse spaces. Click any view to enlarge.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter Gallery">
+          <button type="button" class="filter-tab active" data-gallery-filter="All">All Views</button>
+          <button type="button" class="filter-tab" data-gallery-filter="Exterior">Exterior</button>
+          <button type="button" class="filter-tab" data-gallery-filter="Amenities">Amenities</button>
+          <button type="button" class="filter-tab" data-gallery-filter="Greens">Greens</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Populated from js/site-config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 10: LOCATION & CONNECTIVITY
+         ========================================================= -->
+    <section class="section section-light" id="location">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow">PRIME NCR CORRIDOR</span>
+          <h2 class="section-title">Location Advantages &amp; Connectivity</h2>
+          <p class="section-subtitle">
+            Strategically connected across Noida, Greater Noida West, expressways, metro stations, schools, hospitals, and commercial hubs.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-map-card reveal">
+            <img id="location-map-img" src="assets/brochure/location-map.jpg" alt="Brochure connectivity map for Noida and Greater Noida West" loading="lazy" style="cursor: pointer;" />
+            <div class="location-map-bar">
+              <span>Brochure Connectivity Map (Click to Zoom)</span>
+              <button type="button" class="btn btn-gold btn-sm" data-open-modal="site-visit">
+                Get Exact Location &amp; Site Visit
+              </button>
+            </div>
+          </div>
+
+          <div class="location-list-wrap reveal">
+            <div class="location-cards" id="location-cards">
+              <!-- Populated from js/site-config.js -->
+            </div>
+            <div class="location-cta-box">
+              <div>
+                <h3>Want a Guided Tour of Top Projects?</h3>
+                <p>Book a complimentary site visit with flexible morning or evening slots.</p>
+              </div>
+              <button type="button" class="btn btn-navy" data-open-modal="site-visit">Book Free Site Visit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 11: CONTACT US & SITE VISIT BOOKING
+         ========================================================= -->
+    <section class="section section-navy" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info-panel reveal">
+          <span class="section-eyebrow gold">CONNECT WITH LUXURY HOMES</span>
+          <h2 class="section-title light">Schedule Your Personalized Property Consultation</h2>
+          <p class="contact-lead">
+            Have questions about unit availability, RERA verification, home loan assistance, or site visits? Reach our advisory desk directly.
+          </p>
+
+          <div class="contact-methods">
+            <a href="tel:+919800000000" class="contact-method-card" id="contact-call-link">
+              <div class="method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="method-label">Direct Advisory Helpline</span>
+                <strong data-config="brand.phoneDisplay">+91 98XXX XXXXX</strong>
+              </div>
+            </a>
+
+            <button type="button" class="contact-method-card" id="contact-whatsapp-btn">
+              <div class="method-icon whatsapp" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2z"/></svg>
+              </div>
+              <div>
+                <span class="method-label">WhatsApp Concierge</span>
+                <strong>Instant Floor Plans &amp; Brochure Chat</strong>
+              </div>
+            </button>
+
+            <div class="contact-method-card static">
+              <div class="method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="method-label">Office Address (Editable)</span>
+                <strong data-config="brand.officeAddress">Suite [XX], Commercial Tower, Sector [XX], Greater Noida West / Noida, NCR</strong>
+              </div>
+            </div>
+
+            <div class="contact-method-card static">
+              <div class="method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <span class="method-label">Consultation &amp; Site Visit Hours</span>
+                <strong data-config="brand.workingHours">Mon – Sun: 9:30 AM – 7:30 PM (Site Visits Available Daily)</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-panel reveal">
+          <h3>Book Your Free Site Visit or Request a Callback</h3>
+          <p>Fill out your preferred configuration and visit schedule. Our advisor will confirm shortly.</p>
+
+          <form id="contact-enquiry-form" class="lead-form" data-form-source="Contact Us & Site Visit Section" novalidate>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="contact-name">Full Name *</label>
+                <input type="text" id="contact-name" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="contact-phone">Mobile Number *</label>
+                <div class="phone-input-wrap">
+                  <span class="country-code">+91</span>
+                  <input type="tel" id="contact-phone" name="phone" placeholder="10-digit number" pattern="[0-9]{10}" maxlength="10" required />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" name="email" placeholder="you@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="contact-config">Interested Configuration</label>
+                <select id="contact-config" name="configuration">
+                  <option value="2 BHK Apartments">2 BHK Apartments</option>
+                  <option value="3 BHK Apartments" selected>3 BHK Apartments</option>
+                  <option value="4 BHK Apartments">4 BHK Apartments</option>
+                  <option value="Multiple Options">Compare Multiple Options</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="contact-project">Preferred Project</label>
+                <select id="contact-project" name="project">
+                  <option value="Emerald Courtyard Residences">Emerald Courtyard Residences (Sample)</option>
+                  <option value="Sapphire Horizon Towers">Sapphire Horizon Towers (Sample)</option>
+                  <option value="The Crest Boulevard">The Crest Boulevard (Sample)</option>
+                  <option value="Recommend Best Options">Recommend Best Options</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contact-date">Preferred Site Visit Date</label>
+                <input type="date" id="contact-date" name="visitDate" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message / Requirements (Optional)</label>
+              <textarea id="contact-message" name="message" rows="3" placeholder="Share preferred sector, budget range, or questions..."></textarea>
+            </div>
+
+            <label class="consent-check">
+              <input type="checkbox" name="consent" checked required />
+              <span>I agree to receive property updates and site visit coordination from Luxury Homes (Independent Authorized Channel Partner).</span>
+            </label>
+
+            <button type="submit" class="btn btn-gold btn-block btn-lg">
+              Confirm Site Visit / Send Enquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER & MANDATORY CHANNEL PARTNER / RERA DISCLAIMER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <div class="footer-brand">
+            <span class="brand-name">LUXURY HOMES</span>
+            <span class="brand-partner-badge">AUTHORIZED CHANNEL PARTNER</span>
+          </div>
+          <p class="footer-about">
+            Luxury Homes is an <strong>Independent Authorized Channel Partner</strong> marketing residential properties in Noida, Greater Noida West, and NCR. We assist buyers with transparent project discovery, RERA checks, and guided site visits.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Quick Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#projects">Featured Projects</a></li>
+            <li><a href="#overview">Project Overview</a></li>
+            <li><a href="#floor-plans">Floor Plans</a></li>
+            <li><a href="#price-list">Price List</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Explore More</h4>
+          <ul>
+            <li><a href="#amenities">Amenities</a></li>
+            <li><a href="#gallery">Project Gallery</a></li>
+            <li><a href="#location">Location &amp; Map</a></li>
+            <li><a href="#contact">Contact &amp; Site Visit</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-rera-col">
+          <h4>RERA &amp; Compliance (Editable)</h4>
+          <div class="footer-rera-box">
+            <img src="assets/brochure/rera-qr.png" id="footer-rera-qr" alt="Official Project RERA QR Code" width="64" height="64" />
+            <div>
+              <p><strong>Project RERA:</strong> <span data-config="rera.projectReraNumber">UPRERAPRJ512436/07/2024</span></p>
+              <p><strong>Channel Partner RERA:</strong> <span data-config="rera.channelPartnerReraNumber">UPRERAAGTXXXXX (Placeholder)</span></p>
+              <a href="https://www.up-rera.in/projects" target="_blank" rel="noopener noreferrer" class="rera-portal-link">Verify on UP-RERA Portal &nearr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer">
+        <strong>Disclaimer:</strong> Luxury Homes is an <em>Independent Authorized Channel Partner</em> and not a property developer or builder. The content, images, floor plans, areas, and project highlights displayed on this website are illustrative placeholders for informational and marketing purposes only and do not constitute a legal offer. Official specifications, prices, and terms are governed solely by the respective developer's RERA-registered agreements and allotments. Verify official details on the statutory RERA website before making any purchase decision.
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> LUXURY HOMES — Independent Authorized Channel Partner. All Rights Reserved.</p>
+        <p>Noida • Greater Noida West • NCR</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING WHATSAPP WIDGET & MOBILE STICKY CONVERSION BAR
+       ========================================================= -->
+  <button type="button" class="floating-whatsapp" id="floating-whatsapp-btn" aria-label="Chat on WhatsApp with Luxury Homes">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .422 0 .609.016.188.016.453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.313.328-.141.641.172.313.781 1.297 1.688 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.5.125.688-.094.188-.219.797-.922 1.016-1.234.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.313.156.531.234.609.359.078.125.078.734-.172 1.438z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </button>
+
+  <div class="mobile-sticky-bar" aria-label="Mobile Quick Actions">
+    <a href="tel:+919800000000" class="mobile-action call" id="mobile-call-btn">Call Now</a>
+    <button type="button" class="mobile-action whatsapp" id="mobile-whatsapp-btn">WhatsApp</button>
+    <button type="button" class="mobile-action visit" data-open-modal="site-visit">Site Visit</button>
+  </div>
+
+  <!-- =========================================================
+       INTERACTIVE MODALS (ENQUIRY, RERA QR, LIGHTBOX, PROJECT DETAILS)
+       ========================================================= -->
+  <!-- 1. Lead / Brochure / Site Visit / Price Sheet Modal -->
+  <div class="modal-backdrop" id="enquiry-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="form-kicker" id="modal-kicker">LUXURY HOMES • AUTHORIZED CHANNEL PARTNER</span>
+        <h3 id="modal-title">Enquire Now</h3>
+        <p id="modal-subtitle">Share your contact details to receive verified project information.</p>
+      </div>
+      <form id="modal-enquiry-form" class="lead-form" data-form-source="Popup Enquiry Modal" novalidate>
+        <input type="hidden" id="modal-context" name="context" value="" />
+        <div class="form-group">
+          <label for="modal-name">Full Name *</label>
+          <input type="text" id="modal-name" name="name" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="modal-phone">Mobile / WhatsApp Number *</label>
+          <div class="phone-input-wrap">
+            <span class="country-code">+91</span>
+            <input type="tel" id="modal-phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="modal-email">Email Address</label>
+            <input type="email" id="modal-email" name="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="modal-config">Configuration</label>
+            <select id="modal-config" name="configuration">
+              <option value="2 BHK Apartments">2 BHK Apartments</option>
+              <option value="3 BHK Apartments" selected>3 BHK Apartments</option>
+              <option value="4 BHK Apartments">4 BHK Apartments</option>
+              <option value="All Configurations">All Configurations</option>
+            </select>
+          </div>
+        </div>
+        <label class="consent-check">
+          <input type="checkbox" name="consent" checked required />
+          <span>I authorize Luxury Homes to contact me via Call, SMS, Email, or WhatsApp with project details.</span>
+        </label>
+        <button type="submit" class="btn btn-gold btn-block" id="modal-submit-btn">Submit Enquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 2. RERA QR & Verification Modal -->
+  <div class="modal-backdrop" id="rera-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="rera-modal-title">
+    <div class="modal-dialog modal-sm">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close RERA modal">&times;</button>
+      <div class="rera-modal-body">
+        <span class="form-kicker">STATUTORY RERA REGISTRATION</span>
+        <h3 id="rera-modal-title">Project RERA Registration</h3>
+        <img id="modal-rera-qr-img" src="assets/brochure/rera-qr.png" alt="Official Project RERA QR Code" width="160" height="160" />
+        <p class="rera-modal-code" id="modal-rera-number">UPRERAPRJ512436/07/2024</p>
+        <p class="rera-modal-note">
+          Scan the official RERA QR code above or verify directly on the statutory UP-RERA portal. All RERA fields remain editable in <code>js/site-config.js</code>.
+        </p>
+        <a href="https://www.up-rera.in/projects" target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-block">
+          Visit Official UP-RERA Website &nearr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Floor Plan & Gallery Lightbox Modal -->
+  <div class="modal-backdrop" id="lightbox-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close preview">&times;</button>
+      <div class="lightbox-body">
+        <div class="lightbox-header">
+          <div>
+            <span class="form-kicker" id="lightbox-kicker">ARCHITECTURAL PREVIEW</span>
+            <h3 id="lightbox-title">Preview</h3>
+          </div>
+          <button type="button" class="btn btn-gold btn-sm" id="lightbox-enquire-btn">Enquire for This Option</button>
+        </div>
+        <div class="lightbox-img-wrap">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close project details">&times;</button>
+      <div id="project-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/site-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

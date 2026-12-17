@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-label="Illustrative 3 BHK Floor Plan Placeholder">
+  <defs>
+    <pattern id="grid3" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2E8F0" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="460" fill="#F8FAFC"/>
+  <rect width="640" height="460" fill="url(#grid3)"/>
+  <rect x="20" y="20" width="600" height="420" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="36" y="34" width="220" height="32" rx="4" fill="#0A192F"/>
+  <text x="146" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#E5C77B">3 BHK ILLUSTRATIVE PLAN</text>
+  <text x="580" y="54" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748B">SAMPLE LAYOUT • EDITABLE</text>
+
+  <g transform="translate(65, 86)">
+    <!-- Corner Wrap Balcony -->
+    <rect x="0" y="0" width="38" height="215" fill="#FDF9EE" stroke="#C9A24B" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="19" y="108" text-anchor="middle" transform="rotate(-90 19 108)" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#9A7828">DECK BALCONY</text>
+    <rect x="472" y="15" width="38" height="280" fill="#FDF9EE" stroke="#C9A24B" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="491" y="155" text-anchor="middle" transform="rotate(90 491 155)" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#9A7828">SIT-OUT BALCONY</text>
+
+    <!-- Main Footprint -->
+    <rect x="38" y="0" width="434" height="315" fill="#FFFFFF" stroke="#0A192F" stroke-width="5"/>
+
+    <!-- Bedroom 3 / Study -->
+    <rect x="38" y="0" width="145" height="128" fill="#FFFFFF" stroke="#0A192F" stroke-width="2"/>
+    <rect x="65" y="20" width="88" height="58" rx="4" fill="#F1F5F9" stroke="#C9A24B" stroke-width="1.5"/>
+    <text x="110" y="108" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0A192F">BEDROOM 03</text>
+
+    <!-- Grand Living & Dining -->
+    <rect x="183" y="0" width="150" height="215" fill="#F1F5F9" stroke="#0A192F" stroke-width="2"/>
+    <rect x="206" y="28" width="104" height="44" rx="4" fill="#FFFFFF" stroke="#C9A24B" stroke-width="1.5"/>
+    <rect x="215" y="115" width="86" height="56" rx="4" fill="#FFFFFF" stroke="#C9A24B" stroke-width="1.5"/>
+    <text x="258" y="96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#0A192F">LIVING &amp; DINING</text>
+    <text x="258" y="196" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#64748B">Cross-Ventilated</text>
+
+    <!-- Kitchen + Utility -->
+    <rect x="38" y="128" width="145" height="115" fill="#FFFFFF" stroke="#0A192F" stroke-width="2"/>
+    <rect x="44" y="135" width="24" height="100" fill="#E2E8F0"/>
+    <rect x="44" y="212" width="125" height="24" fill="#E2E8F0"/>
+    <text x="118" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0A192F">KITCHEN</text>
+    <text x="118" y="192" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#64748B">+ Utility Balcony</text>
+
+    <!-- Master Suite -->
+    <rect x="333" y="0" width="139" height="156" fill="#FFFFFF" stroke="#0A192F" stroke-width="2"/>
+    <rect x="355" y="24" width="95" height="68" rx="4" fill="#F1F5F9" stroke="#C9A24B" stroke-width="1.5"/>
+    <text x="402" y="128" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0A192F">MASTER SUITE</text>
+
+    <!-- Baths -->
+    <rect x="333" y="156" width="70" height="58" fill="#EFF6FF" stroke="#0A192F" stroke-width="2"/>
+    <text x="368" y="189" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#0A192F">TOILET 1</text>
+    <rect x="403" y="156" width="69" height="58" fill="#EFF6FF" stroke="#0A192F" stroke-width="2"/>
+    <text x="437" y="189" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#0A192F">TOILET 2</text>
+
+    <!-- Bedroom 2 -->
+    <rect x="333" y="214" width="139" height="101" fill="#FFFFFF" stroke="#0A192F" stroke-width="2"/>
+    <rect x="360" y="226" width="84" height="52" rx="4" fill="#F1F5F9" stroke="#C9A24B" stroke-width="1.5"/>
+    <text x="402" y="298" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0A192F">BEDROOM 02</text>
+
+    <!-- Common Bath + Foyer -->
+    <rect x="38" y="243" width="145" height="72" fill="#EFF6FF" stroke="#0A192F" stroke-width="2"/>
+    <text x="110" y="283" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#0A192F">POWDER / BATH 3</text>
+    <rect x="183" y="215" width="150" height="100" fill="#F8FAFC" stroke="#0A192F" stroke-width="2"/>
+    <text x="258" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#0A192F">ENTRANCE FOYER</text>
+    <path d="M 240 315 L 240 284 A 31 31 0 0 1 271 315" fill="none" stroke="#C9A24B" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(570, 392)">
+    <circle cx="0" cy="0" r="18" fill="#0A192F" stroke="#C9A24B" stroke-width="1.5"/>
+    <polygon points="0,-12 4,2 0,-1 -4,2" fill="#E5C77B"/>
+    <text x="0" y="13" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">N</text>
+  </g>
+  <text x="36" y="424" font-family="system-ui, sans-serif" font-size="10" fill="#64748B">Representative architectural layout. Replace with official developer floor plan &amp; dimensions.</text>
+</svg>

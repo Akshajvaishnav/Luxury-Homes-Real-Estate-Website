@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img" aria-label="Noida and Greater Noida West Connectivity Map Illustration">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="100%" stop-color="#102544"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="720" height="460" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Sector Grid -->
+  <g stroke="#1D3557" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="90" x2="720" y2="90"/>
+    <line x1="0" y1="180" x2="720" y2="180"/>
+    <line x1="0" y1="270" x2="720" y2="270"/>
+    <line x1="0" y1="360" x2="720" y2="360"/>
+    <line x1="120" y1="0" x2="120" y2="460"/>
+    <line x1="240" y1="0" x2="240" y2="460"/>
+    <line x1="360" y1="0" x2="360" y2="460"/>
+    <line x1="480" y1="0" x2="480" y2="460"/>
+    <line x1="600" y1="0" x2="600" y2="460"/>
+  </g>
+
+  <!-- Major Corridors -->
+  <!-- NH-24 / Delhi-Meerut Expressway -->
+  <path d="M 30 70 Q 240 60, 440 85 T 690 75" fill="none" stroke="#C9A24B" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  <text x="200" y="54" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#E5C77B">NH-24 / Delhi–Meerut Expressway</text>
+
+  <!-- Noida-Greater Noida Link Road / 130m Road -->
+  <path d="M 90 220 C 210 215, 320 205, 450 220 C 540 230, 610 275, 675 340" fill="none" stroke="#E5C77B" stroke-width="5" stroke-linecap="round"/>
+  <text x="485" y="212" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">130m Wide Link Corridor</text>
+
+  <!-- FNG Expressway -->
+  <path d="M 275 30 L 295 220 L 325 430" fill="none" stroke="#64748B" stroke-width="3" stroke-dasharray="7 5"/>
+  <text x="308" y="395" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">FNG Expressway</text>
+
+  <!-- Noida Expressway -->
+  <path d="M 60 320 Q 190 350, 390 410" fill="none" stroke="#C9A24B" stroke-width="3.5" opacity="0.75"/>
+  <text x="115" y="365" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#E5C77B">Noida–Greater Noida Expressway</text>
+
+  <!-- Metro Line -->
+  <path d="M 55 150 L 185 170 L 325 190 L 420 215" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="4 4"/>
+  <text x="72" y="138" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#7DD3FC">Metro Connectivity Axis</text>
+
+  <!-- Landmark Nodes -->
+  <g font-family="system-ui, sans-serif">
+    <!-- Sector 52 / Aqua Link -->
+    <circle cx="185" cy="170" r="6" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="185" y="192" text-anchor="middle" font-size="10.5" font-weight="600" fill="#E2E8F0">Sector 52 / 51 Metro</text>
+
+    <!-- Gaur Chowk / Kisan Chowk -->
+    <circle cx="325" cy="190" r="7" fill="#E5C77B" stroke="#0A192F" stroke-width="2"/>
+    <text x="325" y="174" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Gaur City / Kisan Chowk</text>
+
+    <!-- Noida Sec 18 / DND -->
+    <circle cx="72" cy="245" r="6" fill="#FFFFFF" stroke="#C9A24B" stroke-width="2"/>
+    <text x="86" y="266" font-size="10.5" font-weight="600" fill="#CBD5E1">Noida Sec 18 / DND</text>
+
+    <!-- IT & Commercial Hub -->
+    <circle cx="195" cy="312" r="6" fill="#FFFFFF" stroke="#C9A24B" stroke-width="2"/>
+    <text x="195" y="298" text-anchor="middle" font-size="10.5" font-weight="600" fill="#CBD5E1">Noida IT &amp; Business Parks</text>
+
+    <!-- Pari Chowk / Jewar Axis -->
+    <circle cx="615" cy="355" r="6" fill="#FFFFFF" stroke="#C9A24B" stroke-width="2"/>
+    <text x="605" y="380" text-anchor="middle" font-size="10.5" font-weight="600" fill="#CBD5E1">Greater Noida / Jewar Axis</text>
+
+    <!-- Central Featured Zone Marker -->
+    <circle cx="425" cy="218" r="26" fill="#C9A24B" opacity="0.2"/>
+    <circle cx="425" cy="218" r="14" fill="#C9A24B" filter="url(#glow)"/>
+    <circle cx="425" cy="218" r="6" fill="#0A192F"/>
+    <rect x="358" y="242" width="150" height="36" rx="6" fill="#0A192F" stroke="#C9A24B" stroke-width="1.5"/>
+    <text x="433" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E5C77B">GREATER NOIDA WEST</text>
+    <text x="433" y="271" text-anchor="middle" font-size="9" fill="#FFFFFF">Prime Residential Corridor</text>
+  </g>
+
+  <!-- Map Legend / Disclaimer -->
+  <rect x="24" y="408" width="672" height="34" rx="6" fill="#071324" opacity="0.85" stroke="#1E3A5F"/>
+  <text x="360" y="429" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#94A3B8">Schematic NCR Connectivity Map (Not to Scale) • Exact site coordinates shared upon Site Visit confirmation</text>
+</svg>

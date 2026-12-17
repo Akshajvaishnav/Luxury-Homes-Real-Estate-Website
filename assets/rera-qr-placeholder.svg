@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Project RERA QR Code Placeholder">
+  <rect width="120" height="120" rx="8" fill="#FFFFFF" stroke="#C9A24B" stroke-width="3"/>
+  <rect x="8" y="8" width="104" height="104" rx="4" fill="#F8FAFC"/>
+  <!-- Top-left finder -->
+  <rect x="14" y="14" width="26" height="26" rx="2" fill="#0A192F"/>
+  <rect x="19" y="19" width="16" height="16" rx="1" fill="#FFFFFF"/>
+  <rect x="23" y="23" width="8" height="8" fill="#0A192F"/>
+  <!-- Top-right finder -->
+  <rect x="80" y="14" width="26" height="26" rx="2" fill="#0A192F"/>
+  <rect x="85" y="19" width="16" height="16" rx="1" fill="#FFFFFF"/>
+  <rect x="89" y="23" width="8" height="8" fill="#0A192F"/>
+  <!-- Bottom-left finder -->
+  <rect x="14" y="80" width="26" height="26" rx="2" fill="#0A192F"/>
+  <rect x="19" y="85" width="16" height="16" rx="1" fill="#FFFFFF"/>
+  <rect x="23" y="89" width="8" height="8" fill="#0A192F"/>
+  <!-- QR matrix pattern -->
+  <g fill="#0A192F">
+    <rect x="46" y="14" width="6" height="6"/><rect x="58" y="14" width="6" height="6"/><rect x="70" y="14" width="6" height="6"/>
+    <rect x="46" y="26" width="6" height="6"/><rect x="64" y="26" width="6" height="6"/>
+    <rect x="52" y="34" width="6" height="6"/><rect x="70" y="34" width="6" height="6"/>
+    <rect x="14" y="46" width="6" height="6"/><rect x="26" y="46" width="6" height="6"/><rect x="38" y="46" width="6" height="6"/>
+    <rect x="80" y="46" width="6" height="6"/><rect x="94" y="46" width="6" height="6"/><rect x="100" y="52" width="6" height="6"/>
+    <rect x="14" y="58" width="6" height="6"/><rect x="32" y="58" width="6" height="6"/><rect x="88" y="58" width="6" height="6"/>
+    <rect x="20" y="68" width="6" height="6"/><rect x="38" y="68" width="6" height="6"/><rect x="80" y="68" width="6" height="6"/><rect x="98" y="68" width="6" height="6"/>
+    <rect x="46" y="80" width="6" height="6"/><rect x="62" y="80" width="6" height="6"/><rect x="76" y="80" width="6" height="6"/><rect x="94" y="80" width="6" height="6"/>
+    <rect x="54" y="90" width="6" height="6"/><rect x="70" y="90" width="6" height="6"/><rect x="86" y="90" width="6" height="6"/><rect x="100" y="90" width="6" height="6"/>
+    <rect x="46" y="100" width="6" height="6"/><rect x="64" y="100" width="6" height="6"/><rect x="80" y="100" width="6" height="6"/><rect x="96" y="100" width="6" height="6"/>
+  </g>
+  <!-- Center RERA badge -->
+  <rect x="43" y="47" width="34" height="24" rx="4" fill="#0A192F" stroke="#C9A24B" stroke-width="1.5"/>
+  <text x="60" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="7.5" font-weight="700" fill="#E5C77B">RERA</text>
+  <text x="60" y="67" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="5.5" font-weight="600" fill="#FFFFFF">QR SAMPLE</text>
+</svg>
